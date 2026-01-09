@@ -1,0 +1,6 @@
+{
+  "enabled": true,
+  "activation_minutes": 15,
+  "check_minutes": 5,
+  "pulse_ms": 1000
+}
